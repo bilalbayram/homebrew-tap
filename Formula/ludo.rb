@@ -23,8 +23,8 @@ class Ludo < Formula
 
     on_intel do
       # begin:linux-x86_64
-      url "https://github.com/bilalbayram/ludo/releases/download/v0.2.1/ludo-0.2.1-linux-x86_64.tar.gz"
-      sha256 "61fc0f3bffd4344b287962eb6d225e7fc333e8fb71ba4b51f9698dab5d1c235a"
+      url "https://github.com/bilalbayram/ludo/releases/download/v0.3.1/ludo-0.3.1-linux-x86_64.tar.gz"
+      sha256 "650f070999180970c5faa4aa30f0cd4ef51ee849b33ba4cb24a24ae28265d778"
       # end:linux-x86_64
     end
   end
