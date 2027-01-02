@@ -1,14 +1,14 @@
 class Ludo < Formula
   desc "Hourly cloud agent sandboxes on Hetzner Cloud & OVH Public Cloud"
   homepage "https://github.com/bilalbayram/ludo"
-  version "0.3.5"
+  version "0.3.6"
   license :cannot_represent # MITNC-1.0 (source-available)
 
   on_macos do
     on_arm do
       # begin:darwin-arm64
-      url "https://github.com/bilalbayram/ludo/releases/download/v0.3.5/ludo-0.3.5-darwin-arm64.tar.gz"
-      sha256 "4ef4d6e4c6321a37ad79c3b99faf9f5e9f1809ad3be6fb0562970b06241ed6bb"
+      url "https://github.com/bilalbayram/ludo/releases/download/v0.3.6/ludo-0.3.6-darwin-arm64.tar.gz"
+      sha256 "d8c5511b62736d9695fceeaddc6d6bbbc85a4a93e1fe47920aff971db9b073dd"
       # end:darwin-arm64
     end
   end
@@ -16,15 +16,15 @@ class Ludo < Formula
   on_linux do
     on_arm do
       # begin:linux-arm64
-      url "https://github.com/bilalbayram/ludo/archive/refs/tags/v0.1.0.tar.gz"
-      sha256 "32b688f682ed540fbfdbc737de539b365aa45bc020906da7a5feba4879765eb4"
+      url "https://github.com/bilalbayram/ludo/archive/refs/tags/v0.3.6.tar.gz"
+      sha256 "1f63ff87c745ad416d0cf446bbbd49f15863611a8688521fc325788a928a57bc"
       # end:linux-arm64
     end
 
     on_intel do
       # begin:linux-x86_64
-      url "https://github.com/bilalbayram/ludo/releases/download/v0.3.5/ludo-0.3.5-linux-x86_64.tar.gz"
-      sha256 "5b9cd1c4da3043a16da9a607c13708315f9329cf43d719c08e740c40443b928d"
+      url "https://github.com/bilalbayram/ludo/releases/download/v0.3.6/ludo-0.3.6-linux-x86_64.tar.gz"
+      sha256 "3a50e64caccafe123f63476ae75bff46f9a113a76d712117a5bed12e887bc1dc"
       # end:linux-x86_64
     end
   end
