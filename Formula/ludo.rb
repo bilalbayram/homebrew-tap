@@ -7,8 +7,8 @@ class Ludo < Formula
   on_macos do
     on_arm do
       # begin:darwin-arm64
-      url "https://github.com/bilalbayram/ludo/archive/refs/tags/v0.1.0.tar.gz"
-      sha256 "32b688f682ed540fbfdbc737de539b365aa45bc020906da7a5feba4879765eb4"
+      url "https://github.com/bilalbayram/ludo/releases/download/v0.1.0/ludo-0.1.0-darwin-arm64.tar.gz"
+      sha256 "730e4b21fd6fe491ef2a537bbabda81f873ab8f0723b23271f571d35e5ab7966"
       # end:darwin-arm64
     end
   end
