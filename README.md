@@ -2,6 +2,12 @@
 
 Homebrew formulae by [@bilalbayram](https://github.com/bilalbayram).
 
+## Install Ludo
+
+```bash
+brew install bilalbayram/tap/ludo
+```
+
 ## Install Sekans
 
 ```bash
