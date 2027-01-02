@@ -1,14 +1,14 @@
 class Ludo < Formula
   desc "Hourly cloud agent sandboxes on Hetzner Cloud & OVH Public Cloud"
   homepage "https://github.com/bilalbayram/ludo"
-  version "0.1.0"
+  version "0.2.0"
   license :cannot_represent # MITNC-1.0 (source-available)
 
   on_macos do
     on_arm do
       # begin:darwin-arm64
-      url "https://github.com/bilalbayram/ludo/releases/download/v0.1.0/ludo-0.1.0-darwin-arm64.tar.gz"
-      sha256 "730e4b21fd6fe491ef2a537bbabda81f873ab8f0723b23271f571d35e5ab7966"
+      url "https://github.com/bilalbayram/ludo/releases/download/v0.2.0/ludo-0.2.0-darwin-arm64.tar.gz"
+      sha256 "27ad218989c830e2339ac02f5fb57fca49de48022171e8a431f4f161beffa184"
       # end:darwin-arm64
     end
   end
